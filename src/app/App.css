@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Outfit, Arial, Helvetica, sans-serif;
+
+}
+
+body {
+  background-color: #2d2d2d; 
+  color: #e0e0e0;
+}
+
+
+.search-section {
+  background-color: #222; 
+  border-bottom: 2px solid #ff6600;
+}
+
+/* Darken navigation area */
+.nav-section {
+  background-color: #333;
+}
+
+/* Keep story cards bright white */
+.story-card {
+  background: white;
+  color: #333; 
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+  border: 2px solid #ff6600;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.home, .new, .best {
+  padding: 20px;
+}
+
+
+.nav-tab a {
+  color: white;
+}
+
+.search-section p {
+  color: white;
+}
